@@ -13,7 +13,7 @@ The files ending with _*_decompdata.mat_, correspond to the unzipped .dat files.
 The decomposed motor unit files with the spike trains and other information from decomposition has the filename __*_DECOMPOSED.mat__
 We used the information of the motor unit action potential (obtained from spike trigger averaging) to track the motor unit across days (see code /Utilities/match_V5ale.m)
 
-We iterated this code across all days (n=10). Therefore, in each folder, there are 10 files that contain the matched motor unit information (EMG and spikes) as well as the accuracy in tracking. These files are denoted with _Tracking_Day_TargetedDay_and_OtherDay.mat_
+We iterated this code across all days (n=10). Therefore, in each folder, there are 10 files containing the matched motor unit information (EMG and spikes) as well as the accuracy in tracking. These files are denoted with _Tracking_Day_TargetedDay_and_OtherDay.mat_
 
 #
 
