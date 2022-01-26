@@ -6,3 +6,10 @@ The workflow of the software follows this schematic:
 
 raw (.dat) files -> MATLAB (.mat) -> offline filtering and decomposition -> motor unit tracking -> motor unit analysis
 
+# 
+
+For the analysis of the processed files, see the section "Decomposed and tracked data (main.m)". 
+
+#
+
+For the processing of the raw files, see "Raw data analysis" section.
