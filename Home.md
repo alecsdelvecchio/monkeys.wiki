@@ -4,9 +4,13 @@ The raw EMG and cuff nerve stimulations (intensity and responses) were recorded 
 
 The general architecture and workflow of the softwares follows this schematic:
 
-raw (.dat) files -> MATLAB (.mat) -> filtering and decomposition -> motor unit tracking -> motor unit analysis
+raw (.dat) files -> MATLAB (.mat) -> offline filtering and decomposition -> motor unit tracking -> motor unit analysis
 
 # 
+
+Conversion from .dat to .mat
+
+#
 
 Motor unit decomposition
 
