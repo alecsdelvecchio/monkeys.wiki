@@ -1,5 +1,7 @@
-Motor unit decomposition
+After decomposition and motor unit tracking, the data was organized as follows:
 
-Motor units were identified through convolutive blind source separation, see Negro et al. J Neural Engineering https://iopscience.iop.org/article/10.1088/1741-2560/13/2/026027/meta
+The folder: 
 
-All the codes below and analysis will be applied to the processed EMG signals (after convolutive blind source separation). We 
+**yourpath\MonkeySharedFolder\processed_data\MonkeyMI** (or MA) where MI stands for Midori (Monkey 1) and MA stands for Malibu (Monkey 2). 
+
+There are 
