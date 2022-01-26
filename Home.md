@@ -9,6 +9,7 @@ raw (.dat) files -> MATLAB (.mat) -> offline filtering and decomposition -> moto
 # 
 
 For the analysis of the processed files, see the section "Decomposed and tracked data (main.m)". 
+https://github.com/alecsdelvecchio/monkeys/wiki/Decomposed-and-tracked-data-(main.m)
 
 #
 
