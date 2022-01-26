@@ -1,4 +1,6 @@
-After decomposition and motor unit tracking, the data is processed and organized as follow: 
+After decomposition and motor unit tracking, the data is organized (1) and processed (2) as follow: 
+
+1) ORGANIZATION: 
 
 The folder: 
 
