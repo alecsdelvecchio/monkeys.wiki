@@ -1,6 +1,6 @@
 After decomposition and motor unit tracking, the data is organized (1) and processed (2) as follow: 
 
-1) ORGANIZATION: 
+1) ORGANIZATION
 
 The folder: 
 
@@ -15,4 +15,11 @@ We used the information of the motor unit action potential (obtained from spike 
 
 We iterated this code across all days (n=10). Therefore, in each folder, there are 10 files that contain the matched motor unit information (EMG and spikes) as well as the accuracy in tracking. These files are denoted with _Tracking_Day_TargetedDay_and_OtherDay.mat_
 
-To display all of these values and accuracy, see subsection below. 
+#
+
+2) PROCESSING
+
+To display all of these values and accuracy, most of the figures can be plotted in the sections of **__main.m__** code. This code runs the analysis for all days and both monkeys. There are some options to improve speed (omitting the NMF and synchronization, this takes days of processing depending on computer power).  We output of factorization can be extracted from matlab data files (_MonkeySharedFolder\script_processed_files\Analisi_NNMF_11_11_2021_). 
+
+Read carefully the txt file (_MonkeySharedFolder\script_processed_files\README.txt), which contains the information on all the variables in this folder.
+ 
