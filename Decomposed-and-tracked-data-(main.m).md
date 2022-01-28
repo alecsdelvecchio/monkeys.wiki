@@ -21,5 +21,7 @@ We iterated this code across all days (n=10). Therefore, in each folder, there a
 
 To display all of these values and accuracy, most of the figures can be plotted in the sections of **__main.m__** code. This code runs the analysis for all days and both monkeys. There are some options to improve speed (omitting the NMF and synchronization, this takes 2-3 days of processing).  The output of factorization can be extracted from matlab data files (_MonkeySharedFolder\script_processed_files\Analisi_NNMF_11_11_2021_). 
 
+NOTE that you should run the main.m file in sections, i.e., in MATLAB the sections start and end by two %% symbols. Each section in main.m plots some figures in the manuscript. 
+
 Read carefully the txt file (_MonkeySharedFolder\script_processed_files\README.txt), which contains the information on all the variables in this folder.
  
